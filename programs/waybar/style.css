@@ -1,0 +1,71 @@
+* {
+    border: none;
+    font-family: sans-serif, "Symbols Nerd Font";
+    font-weight: bold;
+    font-size: 12px;
+    min-height: 22px;
+}
+
+window#waybar {
+    background: #191724;
+    color: #e0def4;
+    box-shadow:
+        0 10px 15px -3px rgba(0, 0, 0, 0.1),
+        0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+tooltip {
+    background: #1f1d2e;
+    border-radius: 7px;
+    border-width: 2.5px;
+    border-style: solid;
+    border-color: #31748f;
+    padding-right: 5px;
+    padding-left: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#workspaces button {
+    color: #26233a;
+    padding-right: 2px;
+    padding-left: 2px;
+}
+
+#workspaces button:not(:last-child) {
+    margin-right: 3px;
+}
+
+#workspaces button.active {
+    color: #31748f;
+}
+
+#workspaces button:hover {
+    background: rgba(0, 0, 0, 0);
+}
+
+#network,
+#pulseaudio,
+#bluetooth,
+#custom-logout {
+    font-size: 14px;
+}
+
+#window,
+#clock,
+#pulseaudio,
+#workspaces,
+#network,
+#bluetooth,
+#custom-logout {
+    padding: 1.5px 7px 1.5px 7px;
+}
+
+#status {
+    border-radius: 10px;
+    padding: 0px 4px;
+}
+
+#status:hover {
+    background-color: #26233a;
+}
