@@ -126,6 +126,7 @@
     # Apps
     nautilus
     jetbrains-toolbox
+    gnome-calendar
   ];
 
   programs.niri.enable = true;

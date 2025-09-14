@@ -10,5 +10,6 @@
     ./fuzzel.nix
     ./waybar/waybar.nix
     ./zed.nix
+    ./swaync/swaync.nix
   ];
 }

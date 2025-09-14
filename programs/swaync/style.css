@@ -1,0 +1,360 @@
+/* Rose Pine Color Palette */
+/*
+ * Base: #191724
+ * Surface: #1f1d2e
+ * Overlay: #26233a
+ * Muted: #6e6a86
+ * Subtle: #908caa
+ * Text: #e0def4
+ * Love: #eb6f92
+ * Gold: #f6c177
+ * Rose: #ebbcba
+ * Pine: #31748f
+ * Foam: #9ccfd8
+ * Iris: #c4a7e7
+ * Highlight Low: #21202e
+ * Highlight Med: #403d52
+ * Highlight High: #524f67
+ */
+
+* {
+    all: unset;
+    font-size: 14px;
+    font-family: system-ui, sans-serif, "Symbols Nerd Font";
+    transition: 200ms;
+}
+
+/* Notification Center */
+.notification-row {
+    outline: none;
+    margin: 5px;
+    padding: 0;
+}
+
+.notification-background {
+    background: transparent;
+}
+
+.notification {
+    background: #1f1d2e;
+    border: 1px solid #403d52;
+    border-radius: 12px;
+    margin: 6px 12px;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.3);
+    padding: 0;
+}
+
+.notification-content {
+    background: transparent;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.close-button {
+    background: #eb6f92;
+    color: #191724;
+    text-shadow: none;
+    padding: 0;
+    border-radius: 50%;
+    margin-top: 5px;
+    margin-right: 5px;
+    box-shadow: none;
+    border: none;
+    min-width: 24px;
+    min-height: 24px;
+}
+
+.close-button:hover {
+    background: #f6c177;
+    transition: all 0.15s ease-in-out;
+}
+
+.notification-default-action,
+.notification-action {
+    padding: 4px;
+    margin: 0;
+    box-shadow: none;
+    background: transparent;
+    border: none;
+    color: #e0def4;
+}
+
+.notification-default-action:hover,
+.notification-action:hover {
+    background: #26233a;
+}
+
+/* Notification Elements */
+.image {
+    border-radius: 8px;
+    margin: 4px;
+}
+
+.summary {
+    font-size: 16px;
+    font-weight: 700;
+    background: transparent;
+    color: #e0def4;
+    text-shadow: none;
+}
+
+.time {
+    font-size: 12px;
+    font-weight: 400;
+    background: transparent;
+    color: #908caa;
+    text-shadow: none;
+    margin-right: 24px;
+}
+
+.body {
+    font-size: 14px;
+    font-weight: 400;
+    background: transparent;
+    color: #e0def4;
+    text-shadow: none;
+    opacity: 0.9;
+}
+
+/* Control Center */
+.control-center {
+    background: #191724;
+    border: 3px solid #31748f;
+    border-radius: 12px;
+    margin: 18px;
+    padding: 12px;
+}
+
+.control-center-list {
+    background: transparent;
+}
+
+.control-center-list-placeholder {
+    opacity: 0.5;
+}
+
+/* Widgets */
+.widget-title {
+    color: #e0def4;
+    background: #26233a;
+    padding: 8px 12px;
+    margin: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.widget-title > button {
+    font-size: 14px;
+    color: #e0def4;
+    text-shadow: none;
+    background: #eb6f92;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+.widget-title > button:hover {
+    background: #f6c177;
+}
+
+/* DND Widget */
+.widget-dnd {
+    background: #26233a;
+    padding: 14px 12px;
+    margin: 8px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #e0def4;
+}
+
+.widget-dnd > switch {
+    background: #403d52;
+    border-radius: 12px;
+}
+
+.widget-dnd > switch:checked {
+    background: #31748f;
+}
+
+.widget-dnd > switch slider {
+    background: #e0def4;
+    border-radius: 50%;
+}
+
+/* MPRIS Widget */
+.widget-mpris {
+    background: #1f1d2e;
+    padding: 12px;
+    margin: 8px;
+    border-radius: 8px;
+    color: #e0def4;
+}
+
+.widget-mpris-player {
+    background: #26233a;
+    border-radius: 8px;
+}
+
+.widget-mpris-player box {
+    padding: 4px 0px 4px 4px;
+}
+
+.mpris-background {
+    filter: brightness(0.2) blur(10px);
+}
+
+.widget-mpris-album-art {
+    border-radius: 6px;
+}
+
+.widget-mpris-title {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.widget-mpris-subtitle {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+/* Volume Widget */
+.widget-volume {
+    background: #1f1d2e;
+    padding: 8px 12px;
+    margin: 8px;
+    border-radius: 8px;
+    color: #e0def4;
+}
+
+.widget-volume > box > button {
+    background: #26233a;
+    border: none;
+    border-radius: 6px;
+    padding: 8px;
+    margin: 4px;
+    font-size: 18px;
+}
+
+.widget-volume > box > button:hover {
+    background: #403d52;
+}
+
+.widget-volume scale {
+    min-width: 120px;
+    margin-left: 8px;
+}
+
+.widget-volume scale slider {
+    background: #e0def4;
+    border-radius: 50%;
+    min-width: 14px;
+    min-height: 14px;
+}
+
+.widget-volume scale trough {
+    background: #403d52;
+    border-radius: 6px;
+    min-height: 6px;
+}
+
+.widget-volume scale highlight {
+    background: #31748f;
+    border-radius: 6px;
+}
+
+.per-app-volume {
+    background: #26233a;
+    padding: 8px;
+    margin: 4px;
+    border-radius: 6px;
+}
+
+/* Buttons Grid */
+.widget-buttons-grid {
+    background: #1f1d2e;
+    padding: 8px;
+    margin: 8px;
+    border-radius: 8px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button {
+    background: #26233a;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 4px;
+    font-size: 20px;
+    color: #e0def4;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:hover {
+    background: #403d52;
+    color: #9ccfd8;
+}
+
+/* Active/toggled button state */
+.widget-buttons-grid > flowbox > flowboxchild > button.toggle.active {
+    background: #31748f;
+    color: #e0def4;
+}
+
+/* Scrollbar */
+.widget-scroller {
+    background: transparent;
+}
+
+scrollbar {
+    background: transparent;
+}
+
+scrollbar slider {
+    background: #403d52;
+    border-radius: 8px;
+    min-width: 6px;
+}
+
+scrollbar slider:hover {
+    background: #524f67;
+}
+
+/* Notification Urgency Colors */
+.critical {
+    border: 2px solid #eb6f92;
+}
+
+.low {
+    border: 1px solid #31748f;
+}
+
+.normal {
+    border: 1px solid #403d52;
+}
+
+/* Notification Groups */
+.notification-group {
+    background: #1f1d2e;
+    margin: 8px;
+    border-radius: 8px;
+}
+
+.notification-group-headers {
+    color: #e0def4;
+    font-weight: bold;
+    padding: 8px;
+}
+
+.notification-group-collapse-button,
+.notification-group-close-button {
+    background: transparent;
+    color: #e0def4;
+    border: none;
+    padding: 4px;
+    margin: 4px;
+    border-radius: 6px;
+}
+
+.notification-group-collapse-button:hover,
+.notification-group-close-button:hover {
+    background: #403d52;
+}

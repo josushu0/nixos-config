@@ -20,10 +20,7 @@ tooltip {
     border-width: 2.5px;
     border-style: solid;
     border-color: #31748f;
-    padding-right: 5px;
-    padding-left: 5px;
-    padding-top: 5px;
-    padding-bottom: 5px;
+    padding: 5px;
 }
 
 #workspaces button {
@@ -51,6 +48,14 @@ tooltip {
     font-size: 14px;
 }
 
+#network {
+    margin-left: 6px;
+}
+
+#custom-logout {
+    margin-right: 6px;
+}
+
 #window,
 #clock,
 #pulseaudio,
@@ -58,12 +63,11 @@ tooltip {
 #network,
 #bluetooth,
 #custom-logout {
-    padding: 1.5px 7px 1.5px 7px;
+    padding: 0px 7px 0px 7px;
 }
 
 #status {
-    border-radius: 10px;
-    padding: 0px 4px;
+    border-radius: 10px 0px 0px 10px;
 }
 
 #status:hover {

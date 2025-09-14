@@ -26,7 +26,15 @@
         };
 
         clock = {
-          format = "{:%a, %d. %b  %H:%M}";
+          format = "{:L%a, %d. %b  %H:%M}";
+          tooltip-format = "<span font='Monaspace Argon'>{calendar}</span>";
+          calendar = {
+            mode = "month";
+            start-from = "sunday";
+            format = {
+              today = "<span color='#31748f'>{}</span>";
+            };
+          };
         };
 
         "group/status" = {
@@ -50,7 +58,6 @@
             ethernet = "󰈀";
             wifi = "󰖩";
           };
-          # on-click = "iwmenu -l fuzzel";
           on-click = "swaync-client -t";
         };
 
@@ -67,7 +74,6 @@
           scroll-step = 1;
           on-scroll-up = "swayosd-client --output-volume raise";
           on-scroll-down = "swayosd-client --output-volume lower";
-          # on-click = "ghostty --title='wiremix' -e wiremix";
           on-click = "swaync-client -t";
           on-click-middle = "swayosd-client --output-volume mute-toggle";
           ignored-sinks = [ "Easy Effects Sink" ];
@@ -80,13 +86,11 @@
           tooltip-format = "{controller_alias}\t{controller_address}";
           tooltip-format-connected = "{controller_alias}\t{controller_address}\n\n{device_enumerate}";
           tooltip-format-enumerate-connected = "{device_alias}\t{device_address}";
-          # on-click = "bzmenu -l fuzzel";
           on-click = "swaync-client -t";
         };
 
         "custom/logout" = {
           format = "󰐥";
-          # on-click = "wlogout";
           on-click = "swaync-client -t";
           tooltip = false;
         };

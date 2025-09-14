@@ -3,7 +3,7 @@ $env.config.show_banner = false
 
 # variables
 $env.STARSHIP_CONFIG = $env.HOME + '/.config/starship/starship.toml'
-$env.EDITOR = 'nvim'
+$env.EDITOR = 'zeditor'
 
 # starship
 mkdir ($nu.data-dir | path join "vendor/autoload")

@@ -55,6 +55,9 @@
       terminal = {
         button = false;
       };
+      tabs = {
+        close_position = "left";
+      };
     };
   };
 }
