@@ -11,5 +11,6 @@
     ./waybar/waybar.nix
     ./zed.nix
     ./swaync/swaync.nix
+    ./wleave/wleave.nix
   ];
 }

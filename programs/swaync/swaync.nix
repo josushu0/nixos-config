@@ -83,7 +83,7 @@
             }
             {
               label = "󰐥";
-              command = "wlogout";
+              command = "wleave";
               type = "normal";
             }
           ];

@@ -5,7 +5,7 @@
     enable = true;
     settings = {
       font-family = "Monaspace Argon";
-      theme = "dark:rose-pine,light:rose-pine-dawn";
+      theme = "dark:Rose Pine,light:Rose Pine Dawn";
       window-decoration = "none";
       window-padding-balance = true;
       window-padding-x = 5;

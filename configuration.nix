@@ -93,6 +93,7 @@
     oreo-cursors-plus
     morewaita-icon-theme
     wlogout
+    wleave
     bzmenu
     iwmenu
     swww

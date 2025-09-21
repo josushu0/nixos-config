@@ -1,0 +1,43 @@
+window {
+    background-color: rgba(25, 23, 36, 0.9); /* base w/ transparency */
+}
+
+button {
+    background-color: #1f1d2e; /* surface */
+    color: #e0def4; /* text */
+    border-radius: 12px;
+    border: 2px solid transparent;
+    padding: 20px;
+    font-size: 18px;
+    margin: 10px;
+    transition:
+        background-color 0.2s,
+        border 0.2s;
+}
+
+button:focus,
+button:hover {
+    background-color: #26233a; /* overlay */
+    border: 2px solid #31748f; /* pine highlight */
+}
+
+#lock {
+    color: #31748f; /* pine */
+}
+
+#logout {
+    color: #f6c177; /* gold */
+}
+
+#suspend,
+#hibernate {
+    color: #9ccfd8; /* foam */
+}
+
+#reboot {
+    color: #ebbcba; /* rose */
+}
+
+#shutdown {
+    color: #eb6f92; /* love */
+}
