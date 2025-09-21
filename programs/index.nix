@@ -12,5 +12,6 @@
     ./zed.nix
     ./swaync/swaync.nix
     ./wleave/wleave.nix
+    ./hyprlock.nix
   ];
 }

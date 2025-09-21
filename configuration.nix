@@ -92,7 +92,6 @@
     waybar
     oreo-cursors-plus
     morewaita-icon-theme
-    wlogout
     wleave
     bzmenu
     iwmenu
@@ -144,8 +143,11 @@
   fonts.packages = with pkgs; [
     monaspace
     nerd-fonts.symbols-only
+    inter
   ];
   fonts.fontDir.enable = true;
+
+  security.pam.services.hyprlock = { };
 
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
 
