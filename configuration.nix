@@ -97,13 +97,10 @@
     iwmenu
     swww
     swayosd
-    file-roller
-    loupe
     gnome.gvfs
-    zed-editor
-    swayidle
     swaynotificationcenter
     hyprlock
+    hypridle
 
     # Terminal
     starship
@@ -126,6 +123,9 @@
     # Apps
     nautilus
     jetbrains-toolbox
+    zed-editor
+    file-roller
+    loupe
     gnome-calendar
   ];
 

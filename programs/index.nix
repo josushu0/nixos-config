@@ -13,5 +13,6 @@
     ./swaync/swaync.nix
     ./wleave/wleave.nix
     ./hyprlock.nix
+    ./hypridle.nix
   ];
 }

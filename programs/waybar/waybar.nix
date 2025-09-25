@@ -35,6 +35,7 @@
               today = "<span color='#31748f'>{}</span>";
             };
           };
+          on-click = "gnome-calendar";
         };
 
         "group/status" = {
